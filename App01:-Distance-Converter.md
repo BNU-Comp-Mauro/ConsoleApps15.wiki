@@ -45,28 +45,28 @@ The Application should:
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
 | 01 | Miles to Feet | miles = 1.0 | 5280 | 5280 | ok |
-| 02 | Miles to Feet | miles = 2.0 | 10560 |  | |
-| 03 | Feet to Miles | feet = 5280 | 1.0 |  | |
-| 04 | Feet to Miles | feet = 10560 | 2.0 |  | |
-| 05 | Miles to Metres | miles = 1.0 | 1609.34 |  | |
-| 06 | Miles to Metres | miles = 1.0 | 3218.69 |  | |
-| 07 | Metres to Miles | metres = 1609.34 | 1.0 |  | |
-| 08 | Miles to Metres | metres = 3218.69 | 2.0 |  | |
-| 09 | Metres to Feet | metres = 1.0 | 3.28084 |  | |
-| 10 | Metres to Feet | metres = 2.0 | 6.56168 |  | |
-| 11 | Feet to Metres | feet = 3.28084 | 1.0 |  | |
-| 12 | Feet to Metres | feet = 6.56168 | 2.0 |  | |
+| 02 | Miles to Feet | miles = 2.0 | 10560 | 10560 | ok |
+| 03 | Feet to Miles | feet = 5280 | 1.0 | 1 | ok |
+| 04 | Feet to Miles | feet = 10560 | 2.0 | 2 | ok |
+| 05 | Miles to Metres | miles = 1.0 | 1609.34 | 1609.344 | not rounded down |
+| 06 | Miles to Metres | miles = 2.0 | 3218.69 | 3218.688 | not rounded up |
+| 07 | Metres to Miles | metres = 1609.34 | 1.0 | 0.999997514515231 | not rounded up |
+| 08 | Meters to Miles | metres = 3218.69 | 2.0 | 2.0000012427423846 | not rounded down |
+| 09 | Metres to Feet | metres = 1.0 | 3.28084 | 3.2808399 | not rounded up |
+| 10 | Metres to Feet | metres = 2.0 | 6.56168 | 6.5616798 | not rounded up |
+| 11 | Feet to Metres | feet = 3.28084 | 1.0 | 1.0000000304799999 | not rounded down |
+| 12 | Feet to Metres | feet = 6.56168 | 2.0 | 2.0000000609599997 | not rounded down |
 
 ## Invalid Data
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
 | 01 | Invalid distance | miles = 1.0m | Error Message |  | |
-| 02 | Invalid unit | choice = 55 | Error Message |  | |
+| 02 | Invalid unit | choice = 55 | Error Message | Error Message | ok |
 | 03 | Invalid number | choice = "miles" | Error Message |  | |
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Error message for invalid number.
+2. Error message for invalid distance.
+3. Web front UI.
+4. Additional units like yards and leagues.
+5. Memory function to store previously output results.
