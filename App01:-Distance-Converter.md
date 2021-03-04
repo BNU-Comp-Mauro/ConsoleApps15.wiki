@@ -60,11 +60,10 @@ The Application should:
 ## Invalid Data
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Invalid distance | miles = 1.0m | Error Message |  | |
+| 01 | Invalid distance | miles = 1.0m | Error Message | - | no error message displayed |
 | 02 | Invalid unit | choice = 55 | Error Message | Error Message | ok |
-| 03 | Invalid number | choice = "miles" | Error Message |  | |
+| 03 | Invalid number | choice = "miles" | Error Message | - | no error message displayed |
 ## Evaluation (20 Marks)
-*The student should add five limitations or useful extensions that could be added to the application*
 1. Error message for invalid number.
 2. Error message for invalid distance.
 3. Web front UI.
