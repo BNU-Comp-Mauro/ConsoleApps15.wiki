@@ -33,7 +33,6 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ![Class Diagram](https://github.com/BNU-Comp-Mauro/ConsoleApps15/blob/master/ConsoleAppProject/Images/app02umlclass.png)
 ## Testing
 ### Console Screen Shots (12 Marks)
-*The student should add one or more example screen shot(s) here which shows the application from start to finish*
 1. Starting the Application
 2. Inputting values
 3. Outputting results
@@ -60,3 +59,4 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 3. Add advice to the underweight/overweight output, as to help people get healthier.
 4. Error messages for inputing strings instead of values for height and weight.
 5. Multiple language options.
+6. Add information for people inside BAME groups, so as to advise them on what to do if the output is deemed risky.
