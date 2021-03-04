@@ -30,7 +30,6 @@ The Application should:
 ## Design: UML Class Diagram (10 Marks)
 ![App01 Class Diagram](https://github.com/BNU-Comp-Mauro/ConsoleApps15/blob/master/ConsoleAppProject/Images/app01umlclass.png)
 
-*This was completed in Visual Studio which cannot display the relationships and therefore gets less marks (2) than the same diagram completed in Visual Paradigm.*
 ## Testing: Screen Shots (16 Marks)
 ![Screen Shot](https://github.com/BNU-Comp-Mauro/ConsoleApps15/blob/master/ConsoleAppProject/Images/app01console1.png)
 ![Screen Shot](https://github.com/BNU-Comp-Mauro/ConsoleApps15/blob/master/ConsoleAppProject/Images/app01console2.png)
