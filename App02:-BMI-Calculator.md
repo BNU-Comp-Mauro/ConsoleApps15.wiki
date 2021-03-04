@@ -30,7 +30,7 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ### UML Activity Diagram
 ![Activity Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App02_ActivityDiagram.jpg)
 ### UML Class Diagram (10 Marks)
-*The student should add a full class diagram here*
+![Class Diagram](https://github.com/BNU-Comp-Mauro/ConsoleApps15/blob/master/ConsoleAppProject/Images/app02umlclass.png)
 ## Testing
 ### Console Screen Shots (12 Marks)
 *The student should add one or more example screen shot(s) here which shows the application from start to finish*
@@ -39,8 +39,8 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 3. Outputting results
 4. Displaying a message to BAME groups    
     
-![BMI Calculator](https://github.com/BNU-Comp-Mauro/ConsoleApps15/blob/master/ConsoleAppProject/Images/consolemetric.png)    
-![BMI Calculator](https://github.com/BNU-Comp-Mauro/ConsoleApps15/blob/master/ConsoleAppProject/Images/consoleimperial.png)
+![BMI Calculator](https://github.com/BNU-Comp-Mauro/ConsoleApps15/blob/master/ConsoleAppProject/Images/app02consolemetric.png)    
+![BMI Calculator](https://github.com/BNU-Comp-Mauro/ConsoleApps15/blob/master/ConsoleAppProject/Images/app02consoleimperial.png)
 ### Web Screen Shots (12 Marks)
 *Please replace these examples*    
 
